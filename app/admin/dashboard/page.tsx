@@ -67,7 +67,7 @@ export default function AdminDashboard() {
     try {
 
       const res = await fetch(
-        'http://localhost:5001/api/stats/branch/1',
+        'https://backend-stocky.onrender.com/api/stats/branch/1',
         {
           headers: {
             Authorization: `Bearer ${token}`,

@@ -71,7 +71,7 @@ export default function WorkerReports() {
   const fetchWorkerBranches = async (userId: number) => {
     const token = localStorage.getItem('token');
     try {
-      const res = await fetch(`http://localhost:5001/api/users/${userId}/branches`, {
+      const res = await fetch(`https://backend-stocky.onrender.com/api/users/${userId}/branches`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       const data = await res.json();
@@ -86,7 +86,7 @@ export default function WorkerReports() {
   const fetchTodaySales = async (userId: number) => {
     const token = localStorage.getItem('token');
     try {
-      const res = await fetch(`http://localhost:5001/api/worker/sales/today?userId=${userId}`, {
+      const res = await fetch(`https://backend-stocky.onrender.com/api/worker/sales/today?userId=${userId}`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       const data = await res.json();
@@ -132,7 +132,7 @@ export default function WorkerReports() {
     };
     
     try {
-      const res = await fetch('http://localhost:5001/api/worker/send-report', {
+      const res = await fetch('https://backend-stocky.onrender.com/api/worker/send-report', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

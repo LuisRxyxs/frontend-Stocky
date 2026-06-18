@@ -82,7 +82,7 @@ export default function AdminReports() {
     try {
 
       const res = await fetch(
-        'http://localhost:5001/api/admin/reports/daily',
+        'https://backend-stocky.onrender.com/api/admin/reports/daily',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -118,7 +118,7 @@ export default function AdminReports() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/admin/reports/${id}/status`,
+        `https://backend-stocky.onrender.com/api/admin/reports/${id}/status`,
         {
           method: 'PUT',
           headers: {

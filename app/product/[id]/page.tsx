@@ -65,8 +65,8 @@ function ProductDetailContent() {
   const fetchProduct = async () => {
     try {
       const url = branchIdParam 
-        ? `http://localhost:5001/api/products/${params.id}?branch=${branchIdParam}`
-        : `http://localhost:5001/api/products/${params.id}`;
+        ? `https://backend-stocky.onrender.com/api/products/${params.id}?branch=${branchIdParam}`
+        : `https://backend-stocky.onrender.com/api/products/${params.id}`;
       
       const res = await fetch(url);
       
@@ -84,14 +84,14 @@ function ProductDetailContent() {
 
   const fetchBranchesInfo = async () => {
     try {
-      const res = await fetch(`http://localhost:5001/api/products/${params.id}/branches`);
+      const res = await fetch(`https://backend-stocky.onrender.com/api/products/${params.id}/branches`);
       if (res.ok) {
         const data = await res.json();
         setBranches(data);
       }
       
       if (branchIdParam) {
-        const branchRes = await fetch(`http://localhost:5001/api/branches/${branchIdParam}`);
+        const branchRes = await fetch(`https://backend-stocky.onrender.com/api/branches/${branchIdParam}`);
         if (branchRes.ok) {
           const branchData = await branchRes.json();
           setCurrentBranch(branchData);

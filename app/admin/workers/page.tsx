@@ -90,7 +90,7 @@ export default function AdminWorkers() {
     try {
 
       const res = await fetch(
-        'http://localhost:5001/api/workers',
+        'https://backend-stocky.onrender.com/api/workers',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -120,7 +120,7 @@ export default function AdminWorkers() {
     try {
 
       const res = await fetch(
-        'http://localhost:5001/api/branches',
+        'https://backend-stocky.onrender.com/api/branches',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -158,7 +158,7 @@ export default function AdminWorkers() {
     try {
 
       const res = await fetch(
-        'http://localhost:5001/api/auth/register',
+        'https://backend-stocky.onrender.com/api/auth/register',
         {
           method: 'POST',
           headers: {
@@ -176,7 +176,7 @@ export default function AdminWorkers() {
         if (selectedBranches.length > 0) {
 
           await fetch(
-            `http://localhost:5001/api/users/${data.user.id}/branches`,
+            `https://backend-stocky.onrender.com/api/users/${data.user.id}/branches`,
             {
               method: 'POST',
               headers: {
@@ -242,7 +242,7 @@ export default function AdminWorkers() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/users/${selectedWorker.id}/branches`,
+        `https://backend-stocky.onrender.com/api/users/${selectedWorker.id}/branches`,
         {
           method: 'POST',
           headers: {
@@ -299,7 +299,7 @@ export default function AdminWorkers() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/auth/users/${id}`,
+        `https://backend-stocky.onrender.com/api/auth/users/${id}`,
         {
           method: 'DELETE',
           headers: {

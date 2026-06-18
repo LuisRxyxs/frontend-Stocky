@@ -115,7 +115,7 @@ export default function AdminStats() {
     try {
 
       const res = await fetch(
-        'http://localhost:5001/api/branches',
+        'https://backend-stocky.onrender.com/api/branches',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -159,7 +159,7 @@ export default function AdminStats() {
     try {
 
       const res = await fetch(
-        'http://localhost:5001/api/stats/all',
+        'https://backend-stocky.onrender.com/api/stats/all',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -233,7 +233,7 @@ export default function AdminStats() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/stats/branch/${selectedBranch}`,
+        `https://backend-stocky.onrender.com/api/stats/branch/${selectedBranch}`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -312,7 +312,7 @@ export default function AdminStats() {
       try {
 
         const res = await fetch(
-          `http://localhost:5001/api/stats/branch/${branch.id}`,
+          `https://backend-stocky.onrender.com/api/stats/branch/${branch.id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`

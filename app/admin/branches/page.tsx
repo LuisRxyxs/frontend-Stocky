@@ -90,7 +90,7 @@ export default function AdminBranches() {
     try {
 
       const res = await fetch(
-        'http://localhost:5001/api/branches',
+        'https://backend-stocky.onrender.com/api/branches',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -132,8 +132,8 @@ export default function AdminBranches() {
 
     const url =
       modalMode === 'add'
-        ? 'http://localhost:5001/api/branches'
-        : `http://localhost:5001/api/branches/${selectedBranch?.id}`;
+        ? 'https://backend-stocky.onrender.com/api/branches'
+        : `https://backend-stocky.onrender.com/api/branches/${selectedBranch?.id}`;
 
     const method =
       modalMode === 'add'
@@ -200,7 +200,7 @@ export default function AdminBranches() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/branches/${id}`,
+        `https://backend-stocky.onrender.com/api/branches/${id}`,
         {
           method: 'DELETE',
           headers: {

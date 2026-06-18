@@ -46,7 +46,7 @@ export default function PublicShop() {
 
   const fetchBranches = async () => {
     try {
-      const res = await fetch('http://localhost:5001/api/branches');
+      const res = await fetch('https://backend-stocky.onrender.com/api/branches');
       const data = await res.json();
       const branchesList = Array.isArray(data) ? data : [];
       setBranches(branchesList);
@@ -65,7 +65,7 @@ export default function PublicShop() {
     if (!selectedBranch) return;
     setLoading(true);
     try {
-      const res = await fetch(`http://localhost:5001/api/products/branch/${selectedBranch}`);
+      const res = await fetch(`https://backend-stocky.onrender.com/api/products/branch/${selectedBranch}`);
       const data = await res.json();
       const productsList = data.products || [];
       setProducts(productsList);

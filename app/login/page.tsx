@@ -19,7 +19,7 @@ export default function LoginPage() {
     setError('');
 
     try {
-      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001/api';
+      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://backend-stocky.onrender.com/api';
       
       const res = await fetch(`${API_URL}/auth/login`, {
         method: 'POST',

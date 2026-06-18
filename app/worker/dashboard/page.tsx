@@ -68,7 +68,7 @@ export default function WorkerDashboard() {
   const fetchWorkerBranches = async (userId: number) => {
     const token = localStorage.getItem('token');
     try {
-      const res = await fetch(`http://localhost:5001/api/users/${userId}/branches`, {
+      const res = await fetch(`https://backend-stocky.onrender.com/api/users/${userId}/branches`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       const data = await res.json();
@@ -92,7 +92,7 @@ export default function WorkerDashboard() {
     setLoadingProducts(true);
     try {
       const token = localStorage.getItem('token');
-      const res = await fetch(`http://localhost:5001/api/products/branch/${selectedBranch}`, {
+      const res = await fetch(`https://backend-stocky.onrender.com/api/products/branch/${selectedBranch}`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       const data = await res.json();

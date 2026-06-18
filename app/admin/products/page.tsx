@@ -136,7 +136,7 @@ function AdminProductsContent() {
     try {
 
       const res = await fetch(
-        'http://localhost:5001/api/branches',
+        'https://backend-stocky.onrender.com/api/branches',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -195,7 +195,7 @@ function AdminProductsContent() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/products/branch/${selectedBranch}`,
+        `https://backend-stocky.onrender.com/api/products/branch/${selectedBranch}`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -223,7 +223,7 @@ function AdminProductsContent() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/stats/branch/${selectedBranch}`,
+        `https://backend-stocky.onrender.com/api/stats/branch/${selectedBranch}`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -261,7 +261,7 @@ function AdminProductsContent() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/branches/${selectedBranch}/upload-excel`,
+        `https://backend-stocky.onrender.com/api/branches/${selectedBranch}/upload-excel`,
         {
           method: 'POST',
           headers: {
@@ -328,7 +328,7 @@ function AdminProductsContent() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/products/${productId}/stock`,
+        `https://backend-stocky.onrender.com/api/products/${productId}/stock`,
         {
           method: 'PUT',
           headers: {
@@ -407,7 +407,7 @@ function AdminProductsContent() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/products/${selectedProduct.id}/upload-image`,
+        `https://backend-stocky.onrender.com/api/products/${selectedProduct.id}/upload-image`,
         {
           method: 'POST',
           headers: {
@@ -474,7 +474,7 @@ function AdminProductsContent() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/products/${selectedProduct.id}/image`,
+        `https://backend-stocky.onrender.com/api/products/${selectedProduct.id}/image`,
         {
           method: 'PUT',
           headers: {
@@ -544,7 +544,7 @@ function AdminProductsContent() {
     try {
 
       const res = await fetch(
-        `http://localhost:5001/api/products/${product.id}/delete-image`,
+        `https://backend-stocky.onrender.com/api/products/${product.id}/delete-image`,
         {
           method: 'DELETE',
           headers: {
